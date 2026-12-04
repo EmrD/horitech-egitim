@@ -1,0 +1,11 @@
+1. Hafta
+
+- git status: Lokal git durumunu gösterir.
+
+- git add DOSYA_ADI: İlgili dosyayı staging alanına ekler. Dosya adı yerine . koyularak dizin belirtilebilir. 
+
+- git commit: Staging alanındaki değişiklikleri commit durumuna getirir. 
+
+- git branch BRANCH_ADI: Branch oluşturur. -d, -D, --all, --show gibi parametreler alabilir. 
+
+- git push: Commit alanındaki değişiklikleri belirtilen origin'e gönderir.
