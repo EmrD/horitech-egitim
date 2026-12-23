@@ -1,0 +1,31 @@
+
+{
+    "HT-100001": {
+        "tur": "ElektronikEkipman",
+        "id": "HT-100001",
+        "ad": "Arduino",
+        "takim": "İka",
+        "durum": "Sağlam",
+        "eklenme_tarihi": "2026-12-23 09:00:00",
+        "voltaj": 5.0
+    },
+    "HT-100002": {
+        "tur": "MekanikEkipman",
+        "id": "HT-100002",
+        "ad": "Gövde",
+        "takim": "Roket",
+        "durum": "Bakımda",
+        "eklenme_tarihi": "2026-12-23 09:00:00",
+        "agirlik": 2.5,
+        "malzeme": "Alüminyum"
+    },
+    "HT-100003": {
+        "tur": "ElektronikEkipman",
+        "id": "HT-100003",
+        "ad": "Raspberry",
+        "takim": "Yapay Zeka",
+        "durum": "Arızalı",
+        "eklenme_tarihi": "2026-12-23 09:00:00",
+        "voltaj": 5.0
+    }
+}
